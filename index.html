@@ -74,6 +74,7 @@
       <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide">
         <a href="#programa" class="text-brand-charcoal hover:text-brand-sage transition" data-i18n="nav.schedule">Programa</a>
         <a href="#ubicacions" class="text-brand-charcoal hover:text-brand-sage transition" data-i18n="nav.locations">Ubicacions</a>
+        <a href="#transport" class="text-brand-charcoal hover:text-brand-sage transition" data-i18n="nav.transport">Autocars</a>
         <a href="#dresscode" class="text-brand-charcoal hover:text-brand-sage transition" data-i18n="nav.dresscode">Vestimenta</a>
         <a href="#regals" class="text-brand-charcoal hover:text-brand-sage transition" data-i18n="nav.gifts">Regals</a>
         <a href="#rsvp" class="text-brand-charcoal hover:text-brand-sage transition" data-i18n="nav.rsvp">RSVP</a>
@@ -109,6 +110,7 @@
     <div id="mobile-menu" class="hidden md:hidden bg-brand-cream border-b border-brand-sand px-6 py-4 space-y-3 text-sm">
       <a href="#programa" onclick="toggleMobileMenu()" class="block text-brand-charcoal hover:text-brand-sage" data-i18n="nav.schedule">Programa</a>
       <a href="#ubicacions" onclick="toggleMobileMenu()" class="block text-brand-charcoal hover:text-brand-sage" data-i18n="nav.locations">Ubicacions</a>
+      <a href="#transport" onclick="toggleMobileMenu()" class="block text-brand-charcoal hover:text-brand-sage" data-i18n="nav.transport">Autocars</a>
       <a href="#dresscode" onclick="toggleMobileMenu()" class="block text-brand-charcoal hover:text-brand-sage" data-i18n="nav.dresscode">Vestimenta</a>
       <a href="#regals" onclick="toggleMobileMenu()" class="block text-brand-charcoal hover:text-brand-sage" data-i18n="nav.gifts">Regals</a>
       <a href="#rsvp" onclick="toggleMobileMenu()" class="block text-brand-sage font-semibold" data-i18n="nav.rsvp">Confirmació (RSVP)</a>
@@ -284,7 +286,7 @@
               Desplaçament cap a la finca
             </h3>
             <p class="text-sm text-brand-muted leading-relaxed" data-i18n="schedule.item2.desc">
-              Temps per acomiadar els nuvis a la sortida de l'església i desplaçar-se cap a La Garriga (uns 40 minuts de trajecte per la C-17). Hi haurà servei d'autocar d'anada i tornada entre Barcelona i Ca n'Illa (podràs indicar si en voldràs fer ús al formulari de confirmació).
+              Temps per acomiadar els nuvis a la sortida de l'església i desplaçar-se cap a La Garriga (uns 40 minuts de trajecte per la C-17). Hi haurà servei d'autocar cap a Ca n'Illa (trobareu tots els detalls dels autocars i tornades a la secció d'Autocars).
             </p>
           </div>
         </div>
@@ -398,6 +400,125 @@
     </div>
   </section>
 
+  <!-- TRANSPORT & BUS INFO SECTION -->
+  <section id="transport" class="screen py-16 sm:py-20 bg-brand-sand/30 border-y border-brand-sand px-4">
+    <div class="max-w-5xl mx-auto space-y-8">
+      
+      <div class="text-center space-y-2">
+        <p class="text-xs uppercase tracking-[0.2em] text-brand-sage font-semibold" data-i18n="transport.tag">Mobilitat</p>
+        <h2 class="font-serif text-4xl sm:text-5xl text-brand-charcoal font-light" data-i18n="transport.title">Autocars i Transport</h2>
+        <p class="text-sm text-brand-muted max-w-xl mx-auto leading-relaxed" data-i18n="transport.subtitle">
+          Perquè pugueu gaudir i celebrar sense preocupar-vos del cotxe, posem a la vostra disposició les següents opcions de transport:
+        </p>
+      </div>
+
+      <!-- 4 Route Cards (2x2 Grid) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- CARD 1: IGUALADA -> BARCELONA -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-brand-sand shadow-sm space-y-3 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <span class="text-xs uppercase tracking-wider font-semibold text-brand-sage bg-brand-cream px-3 py-1 rounded-full border border-brand-sand" data-i18n="transport.card1.badge">
+                ~10:30 h · Anada
+              </span>
+              <span class="text-xs text-brand-muted font-medium">Autocar</span>
+            </div>
+            <h3 class="font-serif text-2xl text-brand-charcoal font-medium pt-1" data-i18n="transport.card1.title">
+              Igualada ➔ Barcelona
+            </h3>
+            <p class="text-xs font-semibold text-brand-sage" data-i18n="transport.card1.route">
+              Igualada ➔ Església de Pompeia
+            </p>
+            <p class="text-sm text-brand-muted leading-relaxed" data-i18n="transport.card1.desc">
+              Servei d'autocar amb sortida des d'Igualada cap a Barcelona, amb arribada directa a l'església per a la cerimònia (12:00 h).
+            </p>
+          </div>
+        </div>
+
+        <!-- CARD 2: BARCELONA -> CA N'ILLA -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-brand-sand shadow-sm space-y-3 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <span class="text-xs uppercase tracking-wider font-semibold text-brand-sage bg-brand-cream px-3 py-1 rounded-full border border-brand-sand" data-i18n="transport.card2.badge">
+                ~13:45 h · Desplaçament
+              </span>
+              <span class="text-xs text-brand-muted font-medium">Autocar</span>
+            </div>
+            <h3 class="font-serif text-2xl text-brand-charcoal font-medium pt-1" data-i18n="transport.card2.title">
+              Barcelona ➔ Ca n'Illa
+            </h3>
+            <p class="text-xs font-semibold text-brand-sage" data-i18n="transport.card2.route">
+              Església de Pompeia ➔ Masia Ca n'Illa (La Garriga)
+            </p>
+            <p class="text-sm text-brand-muted leading-relaxed" data-i18n="transport.card2.desc">
+              En acabar la cerimònia, l'autocar traslladarà els convidats des de l'església directament fins a la finca per a l'aperitiu i el banquet.
+            </p>
+          </div>
+        </div>
+
+        <!-- CARD 3: CA N'ILLA -> IGUALADA -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-brand-sand shadow-sm space-y-3 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <span class="text-xs uppercase tracking-wider font-semibold text-brand-sage bg-brand-cream px-3 py-1 rounded-full border border-brand-sand" data-i18n="transport.card3.badge">
+                Fi de festa · Tornada
+              </span>
+              <span class="text-xs text-brand-muted font-medium">Autocar</span>
+            </div>
+            <h3 class="font-serif text-2xl text-brand-charcoal font-medium pt-1" data-i18n="transport.card3.title">
+              Ca n'Illa ➔ Igualada
+            </h3>
+            <p class="text-xs font-semibold text-brand-sage" data-i18n="transport.card3.route">
+              Masia Ca n'Illa ➔ Igualada
+            </p>
+            <p class="text-sm text-brand-muted leading-relaxed" data-i18n="transport.card3.desc">
+              Servei d'autocar de tornada cap a Igualada en finalitzar la festa perquè tothom pugui gaudir i beure tranquil·lament.
+            </p>
+          </div>
+        </div>
+
+        <!-- CARD 4: CA N'ILLA -> BARCELONA (TAXIS) -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-brand-sand shadow-sm space-y-3 flex flex-col justify-between">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <span class="text-xs uppercase tracking-wider font-semibold text-brand-gold bg-brand-cream px-3 py-1 rounded-full border border-brand-sand" data-i18n="transport.card4.badge">
+                Fi de festa · Barcelona
+              </span>
+              <span class="text-xs text-brand-muted font-medium">Taxis</span>
+            </div>
+            <h3 class="font-serif text-2xl text-brand-charcoal font-medium pt-1" data-i18n="transport.card4.title">
+              Ca n'Illa ➔ Barcelona
+            </h3>
+            <p class="text-xs font-semibold text-brand-sage" data-i18n="transport.card4.route">
+              Masia Ca n'Illa ➔ Barcelona (Taxis)
+            </p>
+            <p class="text-sm text-brand-muted leading-relaxed" data-i18n="transport.card4.desc">
+              Per als convidats que tornin a Barcelona un cop acabada la festa, coordinarem servei de taxis des de la mateixa masia.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Reminder Card linking to RSVP -->
+      <div class="bg-white/90 rounded-2xl p-4 sm:p-5 border border-brand-sand shadow-sm max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3 text-left">
+          <div class="p-2.5 rounded-xl bg-brand-sage-light text-brand-sage-dark shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <p class="text-xs sm:text-sm text-brand-muted leading-relaxed" data-i18n="transport.rsvp_note">
+            Recorda indicar al formulari de confirmació quins trajectes faràs servir per reservar la teva plaça.
+          </p>
+        </div>
+        <a href="#rsvp" class="shrink-0 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-brand-sage text-white hover:bg-brand-sage-dark transition shadow-sm">
+          <span data-i18n="transport.rsvp_btn">Indicar al formulari</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
   <!-- DRESS CODE SECTION -->
   <section id="dresscode" class="screen py-16 bg-brand-sand/30 border-y border-brand-sand px-4">
     <div class="max-w-3xl mx-auto text-center space-y-6">
@@ -454,7 +575,7 @@
           <span class="font-medium" data-i18n="gifts.holder_label">Titulars:</span>
           <div class="flex flex-col items-end font-semibold text-brand-charcoal">
             <span data-i18n="gifts.holder">Alegria &amp; Edu</span>
-            <span>Alegria Boronat de Casacuberta</span>
+            <span>Alegria Boronat i de Casacuberta</span>
           </div>
         </div>
 
