@@ -44,20 +44,31 @@
     }
 
     /* ---- Full-screen responsive sections ---- */
+    :root { --header-h: 4rem; }
+
     html {
-      scroll-padding-top: 4rem;        /* sticky header height */
-      scroll-snap-type: y proximity;   /* gentle snapping, never traps scrolling */
+      scroll-padding-top: var(--header-h);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; } /* only affects anchor clicks now */
     }
     .screen {
-      min-height: calc(100vh - 4rem);   /* fallback */
-      min-height: calc(100svh - 4rem);  /* real visible height on mobile browsers */
+      min-height: calc(100svh - var(--header-h));
+      padding-block: 4rem;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      scroll-snap-align: start;
     }
-    .screen > * { width: 100%; }        /* keep inner containers full width in the flex column */
+
+    .screen > * { width: 100%; }
     .screen-end { justify-content: flex-end; }
+
+    /* Snap only on touch devices */
+    @media (pointer: coarse) {
+      html { scroll-snap-type: y proximity; }
+      .screen:not(.tall) { scroll-snap-align: start; }
+    }
   </style>
 </head>
 <body class="font-sans antialiased text-brand-charcoal bg-brand-cream selection:bg-brand-sage-light selection:text-brand-sage-dark">
@@ -335,7 +346,7 @@
   </section>
 
   <!-- LOCATIONS / UBICACIONS CARDS -->
-  <section id="ubicacions" class="screen py-12 sm:py-16 px-4">
+  <section id="ubicacions" class="screen py-8 sm:py-16 px-4">
     <div class="max-w-5xl mx-auto space-y-8">
       
       <div class="text-center space-y-2">
@@ -599,7 +610,7 @@
   </section>
 
   <!-- RSVP SECTION WITH VESTIDO AMARILLO BACKGROUND (LIGHT & CLEAR FACES) -->
-  <section id="rsvp" class="screen screen-end relative text-center px-4 pt-24 pb-12 sm:pb-16 bg-cover overflow-hidden" style="background-image: url('assets/vestido-amarillo.jpeg'); background-position: 40% 50%;">
+  <section id="rsvp" class="screen screen-end relative text-center px-4 pt-24 pb-12 sm:pb-16 bg-cover overflow-hidden" style="background-image: url('assets/vestido-amarillo.jpeg'); background-position: 40% 47%;">
   <!-- <section id="rsvp" class="screen screen-end relative text-center px-4 pt-24 pb-12 sm:pb-16 bg-cover overflow-hidden" style="background-image: url('assets/vestido-amarillo2.jpeg'); background-position: 45% 50%;"> -->
     
     <!-- Luminous gradient: Completely transparent at top so faces & bright dress shine, softly shaded at bottom behind button -->
@@ -629,9 +640,9 @@
           </a>
         </div>
 
-        <p class="text-[11px] sm:text-xs text-brand-muted" data-i18n="rsvp.form_note">
+        <!-- <p class="text-[11px] sm:text-xs text-brand-muted" data-i18n="rsvp.form_note">
           El formulari et demanarà: noms dels assistents, intoleràncies / menú especial, servei de bus i cançó per a la festa!
-        </p>
+        </p> -->
       </div>
 
       <!-- Direct Contact note -->
