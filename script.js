@@ -99,7 +99,7 @@ const translations = {
     "gifts.title": "Vols ajudar-nos?",
     "gifts.desc": "La vostra presència serà el nostre millor regal. Tot i així, si ens voleu fer un detall, qualsevol aportació que ens ajudi a començar la nostra vida en família serà rebuda amb molt d'afecte.",
     "gifts.holder_label": "Titulars:",
-    "gifts.holder": "Eduardo Soto Ballesteros",
+    "gifts.holder": "Alegria i Edu",
     "gifts.copy_btn": "Copiar IBAN",
     "gifts.concept_note": "Concepte suggerit: El vostre nom + un bon desig!",
 
@@ -206,7 +206,7 @@ const translations = {
     "gifts.title": "¿Quieres ayudarnos?",
     "gifts.desc": "Vuestra presencia será nuestro mejor regalo. Si aun así deseáis tener un detalle con nosotros, cualquier aportación para ayudarnos a comenzar nuestra vida en familia será recibida con mucho cariño.",
     "gifts.holder_label": "Titulares:",
-    "gifts.holder": "Eduardo Soto Ballesteros",
+    "gifts.holder": "Alegria y Edu",
     "gifts.copy_btn": "Copiar IBAN",
     "gifts.concept_note": "Concepto sugerido: Vuestro nombre + ¡un buen deseo!",
 

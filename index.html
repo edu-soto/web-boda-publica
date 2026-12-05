@@ -577,30 +577,30 @@
       </div>
 
       <!-- Account Card -->
-      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-brand-sand shadow-sm max-w-lg mx-auto space-y-5">
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-brand-sand shadow-sm max-w-lg mx-auto space-y-4">
         
-        <div class="flex items-start justify-between text-xs text-brand-muted border-b border-brand-sand pb-3">
-          <span class="font-medium" data-i18n="gifts.holder_label">Titulars:</span>
-          <div class="flex flex-col items-end font-semibold text-brand-charcoal">
-            <span data-i18n="gifts.holder">Alegria &amp; Edu</span>
-            <span>Alegria Boronat i de Casacuberta</span>
-          </div>
+        <div class="flex items-center justify-between gap-4 text-xs border-b border-brand-sand pb-3">
+          <span class="font-medium text-brand-muted" data-i18n="gifts.holder_label">Titulars:</span>
+          <span class="font-semibold text-brand-charcoal" data-i18n="gifts.holder">Alegria &amp; Edu</span>
         </div>
 
-        <div class="space-y-2">
-          <span class="text-[11px] uppercase tracking-wider text-brand-muted font-medium block text-left">IBAN</span>
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-brand-cream/70 border border-brand-sand px-4 py-3 rounded-2xl">
-            <span class="font-mono text-xs sm:text-sm font-semibold text-brand-charcoal tracking-wider select-all break-all text-center sm:text-left">
-              ES32 0182 9003 9102 0737 7004
-            </span>
-            <button onclick="copyIBAN()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-sage text-white text-xs font-semibold hover:bg-brand-sage-dark transition shadow-sm active:scale-95 shrink-0" title="Copiar al portapapeles">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-              <span id="copy-text" data-i18n="gifts.copy_btn">Copiar IBAN</span>
-            </button>
-          </div>
+        <div class="flex items-center justify-between gap-4 text-xs border-b border-brand-sand pb-3">
+          <span class="font-medium text-brand-muted uppercase tracking-wider">IBAN</span>
+          <span class="font-mono font-semibold text-brand-charcoal whitespace-nowrap select-all text-[clamp(0.65rem,3.2vw,0.875rem)]">
+            ES32 0182 9003 9102 0737 7004
+          </span>
         </div>
 
-        <p class="text-xs text-brand-muted italic" data-i18n="gifts.concept_note">
+        <!-- <button onclick="copyIBAN()" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-brand-sage text-white text-xs font-semibold hover:bg-brand-sage-dark transition shadow-sm active:scale-95" title="Copiar al portapapeles">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          <span id="copy-text" data-i18n="gifts.copy_btn">Copiar IBAN</span>
+        </button> -->
+        <!-- <button onclick="copyIBAN()" class="flex mx-auto items-center justify-center gap-1 px-3 py-1.5 rounded-lg bg-brand-sage text-white text-[11px] font-semibold hover:bg-brand-sage-dark transition shadow-sm active:scale-95" title="Copiar al portapapeles">
+          <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          <span id="copy-text" data-i18n="gifts.copy_btn">Copiar IBAN</span>
+        </button> -->
+
+        <p class="text-xs text-brand-muted italic text-center" data-i18n="gifts.concept_note">
           Concepte suggerit: El vostre nom + un bon desig!
         </p>
 
